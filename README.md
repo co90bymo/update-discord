@@ -2,7 +2,7 @@
 
 ```bash
 # Run this in your terminal
-./update_discord
+./update_discord.sh
 ```
 
 1. Deletes Discord
